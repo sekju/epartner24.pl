@@ -1,4 +1,4 @@
-﻿# epartner24.pl
+# epartner24.pl
 
 Minimalna strona startowa domeny epartner24.pl.
 
